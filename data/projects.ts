@@ -30,6 +30,28 @@ export interface Project {
 
 export const projects: Project[] = [
   {
+    id: "wedplan",
+    title: "Wedplan",
+    description:
+      "WedPlan is a role-based wedding planning marketplace connecting engaged couples with vetted professionals. It lets couples browse, filter, and book bespoke services in one centralized hub. Meanwhile, vendors can showcase packages, manage availability, and unlock unlimited listings via Stripe-powered Premium Memberships, while administrators ensure platform quality through active moderation and transaction auditing.",
+    techStack: [
+      "NextJs",
+      "React",
+      "ExpressJs",
+      "TypeScript",
+      "JavaScript",
+      "Tailwind CSS",
+      "BetterAuth",
+      "MongoDB",
+      "Stripe",
+      "HTML",
+    ],
+    githubUrl: "https://github.com/christinapenheiro/wedplan-client",
+    liveUrl: "https://wedplan-client-three.vercel.app",
+    status: "completed",
+    featured: true,
+  },
+  {
     id: "booknook",
     title: "BookNook",
     description:
@@ -71,17 +93,17 @@ export const projects: Project[] = [
     status: "completed",
     featured: true,
   },
-  {
-    id: "fitlog-nextjs",
-    title: "FitLog — Fitness Tracker",
-    description:
-      "A Next.js-powered fitness logging app that allows users to track workouts, sets, reps, and personal records. " +
-      "Demonstrates full-stack data flow with persistent state management and a modern UI.",
-    techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "HTML"],
-    githubUrl:
-      "https://github.com/christinapenheiro/fitlog-project-using-next.js",
-    liveUrl: "https://fitlog-project.vercel.app/",
-    status: "completed",
-    featured: false,
-  },
+  // {
+  //   id: "fitlog-nextjs",
+  //   title: "FitLog — Fitness Tracker",
+  //   description:
+  //     "A Next.js-powered fitness logging app that allows users to track workouts, sets, reps, and personal records. " +
+  //     "Demonstrates full-stack data flow with persistent state management and a modern UI.",
+  //   techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "HTML"],
+  //   githubUrl:
+  //     "https://github.com/christinapenheiro/fitlog-project-using-next.js",
+  //   liveUrl: "https://fitlog-project.vercel.app/",
+  //   status: "completed",
+  //   featured: false,
+  // },
 ];

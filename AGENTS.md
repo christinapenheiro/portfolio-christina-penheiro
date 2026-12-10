@@ -39,3 +39,11 @@ Single Next.js App Router site (Next 16, React 19, Tailwind v4). No tests, CI, m
 ## Known placeholders
 - `app/layout.tsx` still has a placeholder `metadataBase` (`https://yourname.vercel.app`) and references `/og-image.png`, which is not in `public/`.
 - The "Download Resume" button in `HeroSection` links to an external Google Doc; there is no resume file in `public/`.
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->
